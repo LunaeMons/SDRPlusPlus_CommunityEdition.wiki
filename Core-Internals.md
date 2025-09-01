@@ -1240,7 +1240,3 @@ namespace backend {
     }
 }
 ```
-
----
-
-This comprehensive Core Internals page provides the deep implementation details needed for understanding and extending the core SDR++CE system. You can copy this content directly into your GitHub Wiki as the "Core Internals" page.
