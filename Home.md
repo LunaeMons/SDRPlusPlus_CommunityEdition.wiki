@@ -27,12 +27,24 @@ Welcome to the SDR++CE (Community Edition) developer documentation wiki. This co
 ### For New Contributors
 1. **[[Architecture Overview]]** - High-level system understanding
 2. **[[Development Setup]]** - Build environment and tools
-3. **[[Contributing Guidelines]]** - Code style and submission process
+3. **[[AI-Assisted Development]]** - Using Cursor IDE and AI for development
+4. **[[Contributing Guidelines]]** - Code style and submission process
 
 ### For Module Developers
 1. **[[Module Quick Start]]** - Create your first module
 2. **[[Module Patterns]]** - Common development patterns
 3. **[[Module API Reference]]** - Complete API documentation
+
+## 🤖 AI-Powered Development
+
+SDR++CE includes comprehensive **AI assistance configuration** for modern development workflows:
+
+- **Pre-configured Cursor IDE setup** with `.cursorrules` for SDR/DSP development
+- **Context-aware code generation** that understands real-time constraints
+- **Architecture-specific guidance** for threading, performance, and cross-platform development
+- **Intelligent debugging assistance** for complex DSP and threading issues
+
+→ **[[AI-Assisted Development]]** - Learn how to leverage AI for faster, better SDR++CE development
 
 ## 🎯 Key Concepts
 
